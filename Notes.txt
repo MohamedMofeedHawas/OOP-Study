@@ -1,0 +1,17 @@
+- Procedural Programming & Functional Programming => C language
+- Object Oriented Programming => C++ (Not fully OOP) , C# (Fully OOP)
+- OOP Principles:
+* Encapsulation
+* Abstraction
+* Inheritance
+* Polymorphism
+- Class: Blueprint
+- Object: Instance of class
+- Class Members: (Data members (Attributes / Characterstics / Fields), Methods Members (Behaviours))
+- Object State: The state of the object (data members , method memebrs) at specific time
+- Access Modifier => Private , Protected, Public
+- By Default => Class Members are in private state
+- Best Practise : All data members must be private and for each one make setter properity and getter properity
+- Read Only Properity => You make only getter for that data member
+- Write only properity => You make only setter for that data member
+- You can make setter and getter through = -> __declspec(property(get = GetFirstName, put = SetFirstName)) string FirstName;
